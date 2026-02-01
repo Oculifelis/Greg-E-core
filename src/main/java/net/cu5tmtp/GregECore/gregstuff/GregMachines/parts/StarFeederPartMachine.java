@@ -28,7 +28,7 @@ public class StarFeederPartMachine extends ItemBusPartMachine {
 
     public static final MachineDefinition STAR_FEEDER_MACHINE = REGISTRATE.machine("star_feeder", (holder) ->
                     new StarFeederPartMachine(holder, GTValues.UHV))
-            .rotationState(RotationState.ALL)
+            .rotationState(RotationState.NON_Y_AXIS)
             .abilities(StarFeederPartMachine.STAR_FEEDER)
             .workableCasingModel(GTCEu.id("block/casings/gcym/atomic_casing"), GregECore.id("block/overlay/feeder"))
             .tooltips(Component.literal("Use this to feed the star items. Items are inserted every 5 ticks.").withStyle(ChatFormatting.LIGHT_PURPLE))
